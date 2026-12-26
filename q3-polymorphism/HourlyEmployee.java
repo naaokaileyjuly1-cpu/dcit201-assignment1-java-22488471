@@ -1,4 +1,4 @@
-
+// Okantey Naa Okailey 22488471 Question 3: Polymorphism
 public class HourlyEmployee extends Employee{
     private final double hourlyRate;
     private final double hoursWorked;

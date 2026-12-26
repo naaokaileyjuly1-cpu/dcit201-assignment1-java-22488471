@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 2: Inheritance 
 public class VipBus extends IntercityBus {
     private final boolean hasWifi;
 

@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 1: Encapsulation
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet naa = new MoMoWallet("Naa Okailey", "0241234567", "1234");

@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 3: Polymorphism
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         if (staff == null) {

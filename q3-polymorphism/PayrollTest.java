@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 3: Polymorphism
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = new Employee[] {

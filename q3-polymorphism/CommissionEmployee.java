@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 3: Polymorphism
 public class CommissionEmployee extends Employee {
     private final double commissionRate;
     private final double salesAmount;
