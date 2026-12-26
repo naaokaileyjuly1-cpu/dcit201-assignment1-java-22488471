@@ -1,4 +1,4 @@
-
+// Okantey Naa Okailey 22488471 Question 2: Inheritance
 public class VehicleTest {
     public static void main(String[] args) {
         double distanceKm = 20.0;

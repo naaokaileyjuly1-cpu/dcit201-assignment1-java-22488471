@@ -1,4 +1,4 @@
-
+// Okantey Naa Okailey 22488471 Question 2: Inheritance
 public class Trotro extends Vehicle {
     private final String route;
 

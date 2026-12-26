@@ -1,4 +1,4 @@
-
+// Okantey Naa Okailey 22488471 Question 4: Abstraction
 public class SmsNotification extends Notification implements Schedulable {
     private static final int SMS_CHUNK_SIZE = 160;
     private static final double COST_PER_CHUNK = 0.05;

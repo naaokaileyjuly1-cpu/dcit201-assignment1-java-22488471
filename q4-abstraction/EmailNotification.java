@@ -1,3 +1,4 @@
+ // Okantey Naa Okailey 22488471 Question 4: Abstraction
  public class EmailNotification extends Notification implements Schedulable {
     public EmailNotification(String recipient, String message) {
         super(recipient, message);

@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 2: Inheritance
 public class Taxi extends Vehicle{
      private final boolean airConditioned;
 

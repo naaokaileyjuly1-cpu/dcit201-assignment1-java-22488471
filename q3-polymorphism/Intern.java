@@ -1,3 +1,4 @@
+// Okantey Naa Okailey 22488471 Question 3: Polymorphism
 public class Intern extends Employee{
     public static final double STIPEND = 1200.0;
 

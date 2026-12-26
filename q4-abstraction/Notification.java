@@ -1,4 +1,4 @@
-
+// Okantey Naa Okailey 22488471 Question 4: Abstraction
 public abstract class Notification {
     private final String recipient;
     private final String message;
